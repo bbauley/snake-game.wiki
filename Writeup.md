@@ -38,7 +38,7 @@ impl GameObject for Fruit {
   //Functions go here
 }
 ```
-In this case Fruit will have one implementation where 
+In this case Fruit will have one implementation that is inherited from the GameObject trait and one implementation that only has functions that can work with a Fruit object. I found that really nice in my opinion.
 
 
  
