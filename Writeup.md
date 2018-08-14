@@ -17,4 +17,28 @@ Everything *works* in the sense that the snake game does what it is supposed to 
 * Good design for your code makes life *significantly* easier. 
   - *Modularity* - Separating code into directories based on what files are related
   - *Readability* - Reading code that says player.collides(fruit) or player.hits_wall() makes it extremely easy to follow what the code is doing.
+* Structs can be branched into different implementations depending on what is needed. I found it interesting that I can do the following:
+Lets say we have a trait and a struct.....
+```
+trait GameObject {
+  //Functions go here
+}
+
+struct Fruit {
+ //Variables go here 
+}
+```
+I can have multiple implementations of this struct 
+```
+impl Fruit {
+  //Functions go here
+}
+
+impl GameObject for Fruit {
+  //Functions go here
+}
+```
+In this case Fruit will have one implementation where 
+
+
  
