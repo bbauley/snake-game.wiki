@@ -14,10 +14,10 @@ There are 3 main components that are constantly being looked at as the program i
 Everything *works* in the sense that the snake game does what it is supposed to do. The biggest issue that I want to fix is how often it calls the update function. If I called the update function as often as my render function, then the amount of units that I moved needed to be the diameter of the circles. If they weren't the diameter, then they would overlap with each other and it wouldn't look like a snake. If they were the diameter then they're now going A LOT faster and the game is unplayable. The simplest solution I could think of was to keep the units moved the size of the diameter of the circles and call the update function less. The game is playable and it plays like a snake game would but since it's calling the update function less, the gameplay isn't as smooth as it would be if I did call the update function as much as I call the render function.
 
 ## Lessons learned
-* Good design for your code makes life *significantly* easier. 
-  - *Modularity* - Separating code into directories based on what files are related
-  - *Readability* - Reading code that says player.collides(fruit) or player.hits_wall() makes it extremely easy to follow what the code is doing.
-* Structs can be branched into different implementations depending on what is needed. I found it interesting that I can do the following: <br>
+1. *Modularity* - Separating code into directories based on what files are related <br>
+2. *Readability* - Reading code that says player.collides(fruit) or player.hits_wall() makes it extremely easy to follow what the code is doing.
+3. *Implementations* - Structs can be branched into different implementations depending on what is needed. I found it interesting that I can do the following: <br>
+
 Lets say we have a trait and a struct.....
 ```
 trait GameObject {
